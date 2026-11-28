@@ -1,3 +1,9 @@
+## [1.8.1](https://github.com/RikoDEV/morphed-pl/compare/v1.8.0...v1.8.1) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* block Yanosik sponsored map POIs, dark mode for profile settings and achievements ([faa19f3](https://github.com/RikoDEV/morphed-pl/commit/faa19f3674a1150b69aa32a5a286e9ea2212821e))
+
 ## [1.8.0](https://github.com/RikoDEV/morphed-pl/compare/v1.7.7...v1.8.0) (2026-11-28)
 
 ### ✨ New Features
