@@ -145,7 +145,7 @@ jobs:
         run: python .github/scripts/apply_triage.py --check triage/result.json
 
       - name: Upload proposal
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: triage
           path: triage/result.json
