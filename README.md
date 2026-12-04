@@ -29,15 +29,15 @@
 ## 💊 Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.8.4](https://github.com/RikoDEV/morphed-pl/releases/tag/v1.8.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;50 patches total
+> **[v1.8.5](https://github.com/RikoDEV/morphed-pl/releases/tag/v1.8.5)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;50 patches total
 <details open>
 <summary>📦 Lidl Plus&nbsp;&nbsp;•&nbsp;&nbsp;16 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 17.13.6 | 17.14.6 | 17.14.7 |
-| :---: | :---: | :---: |
+| 17.13.6 | 17.14.6 | 17.14.7 | 17.14.21 |
+| :---: | :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -86,8 +86,8 @@
 
 **🎯 Supported versions:**
 
-| 26.08.00 (G) |
-| :---: |
+| 26.08.00 (G) | 26.09.00 (G) |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -139,8 +139,8 @@
 
 **🎯 Supported versions:**
 
-| 5.188.3 |
-| :---: |
+| 5.188.3 | 5.189.0 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -190,8 +190,8 @@
 
 **🎯 Supported versions:**
 
-| 4.50.0 | 4.51.2 |
-| :---: | :---: |
+| 4.50.0 | 4.51.2 | 4.52.1 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
