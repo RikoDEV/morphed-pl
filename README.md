@@ -66,8 +66,8 @@
 
 **🎯 Supported versions:**
 
-| 26.9.0 | 26.10.0 |
-| :---: | :---: |
+| 26.9.0 | 26.10.0 | 26.11.0 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -231,7 +231,7 @@
 The patch bundle is written to `patches/build/libs/patches-*.mpp`. Apply it with [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or the Morphe CLI:
 
 ```sh
-java -jar cli.jar patch --patches patches-*.mpp Yanosik_26.10.0.apkm
+java -jar cli.jar patch --patches patches-*.mpp Yanosik_26.11.0.apkm
 ```
 
 > [!IMPORTANT]
