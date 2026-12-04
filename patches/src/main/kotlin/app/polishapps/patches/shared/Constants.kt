@@ -66,6 +66,7 @@ object Constants {
 
     const val ZABKA_4_50_0 = "4.50.0"
     const val ZABKA_4_51_2 = "4.51.2"
+    const val ZABKA_4_52_1 = "4.52.1"
 
     val COMPATIBILITY_ZABKA = Compatibility(
         name = "Żappka",
@@ -75,21 +76,26 @@ object Constants {
         targets = listOf(
             AppTarget(version = ZABKA_4_50_0, versionCode = 60310),
             AppTarget(version = ZABKA_4_51_2, versionCode = 60768),
+            AppTarget(version = ZABKA_4_52_1, versionCode = 61033),
         ),
     )
 
-    /** For Żappka patches that pin 4.51.2 home feed names. */
-    val COMPATIBILITY_ZABKA_4_51_2 = Compatibility(
+    /** For Żappka patches written against the 4.51.2 home feed, which older builds do not have. */
+    val COMPATIBILITY_ZABKA_HOME = Compatibility(
         name = "Żappka",
         packageName = "pl.zabka.apb2c",
         apkFileType = ApkFileType.APKM,
         appIconColor = 0x08A848,
-        targets = listOf(AppTarget(version = ZABKA_4_51_2, versionCode = 60768)),
+        targets = listOf(
+            AppTarget(version = ZABKA_4_51_2, versionCode = 60768),
+            AppTarget(version = ZABKA_4_52_1, versionCode = 61033),
+        ),
     )
 
     const val LIDL_PLUS_17_13_6 = "17.13.6"
     const val LIDL_PLUS_17_14_6 = "17.14.6"
     const val LIDL_PLUS_17_14_7 = "17.14.7"
+    const val LIDL_PLUS_17_14_21 = "17.14.21"
 
     /**
      * Lidl Plus is a single APK from APKMirror (arm64-v8a, nodpi). The patches pin obfuscated names
@@ -113,6 +119,10 @@ object Constants {
                 version = LIDL_PLUS_17_14_7,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410282),
             ),
+            AppTarget(
+                version = LIDL_PLUS_17_14_21,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410422),
+            ),
         ),
     )
 
@@ -134,6 +144,7 @@ object Constants {
     )
 
     const val OLX_5_188_3 = "5.188.3"
+    const val OLX_5_189_0 = "5.189.0"
 
     /**
      * OLX is a native Kotlin app with Flutter screens, distributed by APKMirror as an APKM bundle
@@ -149,6 +160,10 @@ object Constants {
             AppTarget(
                 version = OLX_5_188_3,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 8453),
+            ),
+            AppTarget(
+                version = OLX_5_189_0,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 8475),
             ),
         ),
     )
@@ -168,6 +183,7 @@ object Constants {
     )
 
     const val VULCAN_26_08_00 = "26.08.00 (G)"
+    const val VULCAN_26_09_00 = "26.09.00 (G)"
 
     val COMPATIBILITY_VULCAN = Compatibility(
         name = "eduVULCAN",
@@ -178,6 +194,10 @@ object Constants {
             AppTarget(
                 version = VULCAN_26_08_00,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1017),
+            ),
+            AppTarget(
+                version = VULCAN_26_09_00,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1027),
             ),
         ),
     )
