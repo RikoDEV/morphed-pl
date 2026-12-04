@@ -29,7 +29,7 @@
 ## 💊 Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.8.5](https://github.com/RikoDEV/morphed-pl/releases/tag/v1.8.5)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;50 patches total
+> **[v1.8.6](https://github.com/RikoDEV/morphed-pl/releases/tag/v1.8.6)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;52 patches total
 <details open>
 <summary>📦 Lidl Plus&nbsp;&nbsp;•&nbsp;&nbsp;16 patches</summary>
 <br>
@@ -61,7 +61,7 @@
 </details>
 
 <details open>
-<summary>📦 Yanosik&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
+<summary>📦 Yanosik&nbsp;&nbsp;•&nbsp;&nbsp;8 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -74,8 +74,10 @@
 | [Block Yanosik telemetry](#block-yanosik-telemetry) | Blocks analytics, crash reporting, usage statistics, the notiOne SDK and Wi-Fi/cell tower data collection. Location reporting for POI alerts and traffic keeps working. |  |
 | [Bypass Android Auto certificate checks](#bypass-android-auto-certificate-checks) | Bypasses the Car App Library host certificate validation so Yanosik works on Android Auto. |  |
 | [Home screen dark mode](#home-screen-dark-mode) | Makes the home screen, user profile settings and achievements follow the system light or dark theme. |  |
-| [Remove Yanosik ads](#remove-yanosik-ads) | Removes banner ads, splash/start adverts, voice adverts, sponsored map and route POIs and selects the ad-free map style. |  |
+| [Remove Yanosik ads](#remove-yanosik-ads) | Removes banner ads, splash/start adverts, voice adverts, sponsored map and route POIs and "Enable PRO" upsells, and selects the ad-free map style. |  |
 | [Remove Yanosik radio](#remove-yanosik-radio) | Removes the built-in Radio Yanosik from the main screen and the map button. |  |
+| [Remove map settings button](#remove-map-settings-button) | Removes the settings cog button from the map. |  |
+| [Tiny map shelf](#tiny-map-shelf) | Leaves only a floating search box at the bottom of the map. |  |
 | [Unlock Yanosik PRO](#unlock-yanosik-pro) | Reports an active premium entitlement and unlocks the PRO-only settings (view after launch, floating icon). |  |
 
 </details>

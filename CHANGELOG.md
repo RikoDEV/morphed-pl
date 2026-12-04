@@ -1,3 +1,9 @@
+## [1.8.6](https://github.com/RikoDEV/morphed-pl/compare/v1.8.5...v1.8.6) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* add Yanosik 26.11.0 support, tiny map shelf and map settings button removal ([395d14c](https://github.com/RikoDEV/morphed-pl/commit/395d14c3eea941573cccc1843c029e59d4f67a99))
+
 ## [1.8.5](https://github.com/RikoDEV/morphed-pl/compare/v1.8.4...v1.8.5) (2026-12-04)
 
 ### 🐛 Bug Fixes
