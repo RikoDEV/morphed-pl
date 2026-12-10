@@ -105,6 +105,8 @@ object Constants {
     const val LIDL_PLUS_17_14_6 = "17.14.6"
     const val LIDL_PLUS_17_14_7 = "17.14.7"
     const val LIDL_PLUS_17_14_21 = "17.14.21"
+    const val LIDL_PLUS_17_14_23 = "17.14.23"
+    const val LIDL_PLUS_17_14_24 = "17.14.24"
 
     /**
      * Lidl Plus is a single APK from APKMirror (arm64-v8a, nodpi). The patches pin obfuscated names
@@ -132,6 +134,14 @@ object Constants {
                 version = LIDL_PLUS_17_14_21,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410422),
             ),
+            AppTarget(
+                version = LIDL_PLUS_17_14_23,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410442),
+            ),
+            AppTarget(
+                version = LIDL_PLUS_17_14_24,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410452),
+            ),
         ),
     )
 
@@ -154,6 +164,7 @@ object Constants {
 
     const val OLX_5_188_3 = "5.188.3"
     const val OLX_5_189_0 = "5.189.0"
+    const val OLX_5_190_0 = "5.190.0"
 
     /**
      * OLX is a native Kotlin app with Flutter screens, distributed by APKMirror as an APKM bundle
@@ -173,6 +184,10 @@ object Constants {
             AppTarget(
                 version = OLX_5_189_0,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 8475),
+            ),
+            AppTarget(
+                version = OLX_5_190_0,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 8500),
             ),
         ),
     )
