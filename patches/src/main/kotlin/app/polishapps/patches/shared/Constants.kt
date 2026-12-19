@@ -76,6 +76,7 @@ object Constants {
     const val ZABKA_4_50_0 = "4.50.0"
     const val ZABKA_4_51_2 = "4.51.2"
     const val ZABKA_4_52_1 = "4.52.1"
+    const val ZABKA_4_53_2 = "4.53.2"
 
     val COMPATIBILITY_ZABKA = Compatibility(
         name = "Żappka",
@@ -86,6 +87,7 @@ object Constants {
             AppTarget(version = ZABKA_4_50_0, versionCode = 60310),
             AppTarget(version = ZABKA_4_51_2, versionCode = 60768),
             AppTarget(version = ZABKA_4_52_1, versionCode = 61033),
+            AppTarget(version = ZABKA_4_53_2, versionCode = 61791),
         ),
     )
 
@@ -98,6 +100,7 @@ object Constants {
         targets = listOf(
             AppTarget(version = ZABKA_4_51_2, versionCode = 60768),
             AppTarget(version = ZABKA_4_52_1, versionCode = 61033),
+            AppTarget(version = ZABKA_4_53_2, versionCode = 61791),
         ),
     )
 
@@ -107,6 +110,7 @@ object Constants {
     const val LIDL_PLUS_17_14_21 = "17.14.21"
     const val LIDL_PLUS_17_14_23 = "17.14.23"
     const val LIDL_PLUS_17_14_24 = "17.14.24"
+    const val LIDL_PLUS_17_14_25 = "17.14.25"
 
     /**
      * Lidl Plus is a single APK from APKMirror (arm64-v8a, nodpi). The patches pin obfuscated names
@@ -142,6 +146,10 @@ object Constants {
                 version = LIDL_PLUS_17_14_24,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410452),
             ),
+            AppTarget(
+                version = LIDL_PLUS_17_14_25,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1470410462),
+            ),
         ),
     )
 
@@ -165,6 +173,7 @@ object Constants {
     const val OLX_5_188_3 = "5.188.3"
     const val OLX_5_189_0 = "5.189.0"
     const val OLX_5_190_0 = "5.190.0"
+    const val OLX_5_191_4 = "5.191.4"
 
     /**
      * OLX is a native Kotlin app with Flutter screens, distributed by APKMirror as an APKM bundle
@@ -188,6 +197,10 @@ object Constants {
             AppTarget(
                 version = OLX_5_190_0,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 8500),
+            ),
+            AppTarget(
+                version = OLX_5_191_4,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 8529),
             ),
         ),
     )
