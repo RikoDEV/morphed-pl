@@ -6,10 +6,15 @@ import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.SupportedAbi
 
 object Constants {
+    const val YANOSIK_26_8_1 = "26.8.1"
     const val YANOSIK_26_9_0 = "26.9.0"
     const val YANOSIK_26_10_0 = "26.10.0"
     const val YANOSIK_26_11_0 = "26.11.0"
 
+    private val TARGET_26_8_1 = AppTarget(
+        version = YANOSIK_26_8_1,
+        versionCodes = mapOf(SupportedAbi.ARM64_V8A to 6001507, SupportedAbi.ARMEABI_V7A to 6001507),
+    )
     private val TARGET_26_9_0 = AppTarget(
         version = YANOSIK_26_9_0,
         versionCodes = mapOf(SupportedAbi.ARM64_V8A to 6001512),
@@ -39,7 +44,7 @@ object Constants {
      * on (gbf, kbb, fz1, ...) change between releases. Each patch keeps its targets per version, see
      * [targetsFor].
      */
-    val COMPATIBILITY_YANOSIK = yanosik(TARGET_26_9_0, TARGET_26_10_0, TARGET_26_11_0)
+    val COMPATIBILITY_YANOSIK = yanosik(TARGET_26_8_1, TARGET_26_9_0, TARGET_26_10_0, TARGET_26_11_0)
 
     /** For patches written against 26.11.0 only. */
     val COMPATIBILITY_YANOSIK_26_11_0 = yanosik(TARGET_26_11_0)
