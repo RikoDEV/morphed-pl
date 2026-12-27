@@ -241,6 +241,7 @@ object Constants {
     const val VULCAN_26_08_00 = "26.08.00 (G)"
     const val VULCAN_26_09_00 = "26.09.00 (G)"
     const val VULCAN_26_09_01 = "26.09.01 (G)"
+    const val VULCAN_26_09_02 = "26.09.02 (G)"
 
     val COMPATIBILITY_VULCAN = Compatibility(
         name = "eduVULCAN",
@@ -259,6 +260,10 @@ object Constants {
             AppTarget(
                 version = VULCAN_26_09_01,
                 versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1037),
+            ),
+            AppTarget(
+                version = VULCAN_26_09_02,
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 1042),
             ),
         ),
     )
